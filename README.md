@@ -1,7 +1,5 @@
 # Proyecto ML + Exposición — Escenario 11
 
-**Estudiante:** Salazar Moring Monserrat (N.11)  
-**Materia:** LI22 — Tecnologías Emergentes  
 **Escenario asignado:** Predicción de rendimiento académico
 
 ## Enfoques a desarrollar
